@@ -1,0 +1,499 @@
+{
+  "_leia": "Preços e catálogo do site. Depois de editar: rode \"npm run dados\" (atualiza a cópia de reserva e os textos fixos do index.html) e \"npm test\" (confere tudo). Preço e condição só mudam com confirmação do dono.",
+  "loja": {
+    "whatsapp": "5522996175259",
+    "whatsappTexto": "(22) 99617-5259"
+  },
+  "pagamento": {
+    "_fatorCartao": "Preço no cartão = Pix × fatorCartao, arredondado ao real. Em 08/12/2026 o dono mandou manter cerca de 12% e conferir todo mês a taxa da maquininha em 10x.",
+    "parcelas": 10,
+    "fatorCartao": 1.125
+  },
+  "condicoes": {
+    "prazoDiasUteis": 20,
+    "garantiaMeses": 6
+  },
+  "tabela": {
+    "_como": "Preço no Pix ou dinheiro (R$) do sofá Ágata, sem acréscimos, pela medida total em cm (já com os braços). Uma tabela por número de módulos. A medida que aparece nas duas tabelas (2,80 m) deixa o cliente escolher. As medidas vão de 10 em 10 cm, sem buracos.",
+    "2": {
+      "150": 2399,
+      "160": 2399,
+      "170": 2399,
+      "180": 2399,
+      "190": 2399,
+      "200": 2399,
+      "210": 2499,
+      "220": 2599,
+      "230": 2699,
+      "240": 2799,
+      "250": 2899,
+      "260": 2999,
+      "270": 3099,
+      "280": 3199
+    },
+    "3": {
+      "280": 3499,
+      "290": 3499,
+      "300": 3499,
+      "310": 3699,
+      "320": 3699,
+      "330": 3699,
+      "340": 4099,
+      "350": 4099,
+      "360": 4099,
+      "370": 4499,
+      "380": 4499,
+      "390": 4499,
+      "400": 4499
+    }
+  },
+  "modulos": {
+    "_como": "Cada módulo mede no máximo isso. Um braço só é oferecido se medida − 2 × braço ≤ módulos × larguraMaximaCm.",
+    "larguraMaximaCm": 120
+  },
+  "bracos": {
+    "_como": "Larguras de braço oferecidas (cm). Medida ímpar em decímetros (ex.: 1,90 m) usa \"impar\"; par (ex.: 2,00 m) usa \"par\". Não mudam o preço.",
+    "impar": [
+      5,
+      15
+    ],
+    "par": [
+      10,
+      20
+    ],
+    "nomes": {
+      "5": "bem fino",
+      "10": "fino",
+      "15": "médio",
+      "20": "largo"
+    }
+  },
+  "molas": {
+    "bonel": {
+      "nome": "Molas bonel",
+      "acrescimoPorModulo": 0,
+      "pillowTopCm": 14
+    },
+    "ensacadas": {
+      "nome": "Molas ensacadas",
+      "acrescimoPorModulo": 200,
+      "pillowTopCm": 18
+    }
+  },
+  "_cores": "Cores (08/12/2026): só as cores que a loja tem, uma por amostra que o dono fotografou. cod é o nosso código interno (SU suede, LI linho, BO bouclê, LH linhão + o número da foto em fotos/tecidos-novos/) e vai na mensagem do WhatsApp; não mude um código já publicado. Cada cor tem o recorte img/amostra/<cod>.webp e .avif (python3 -I tools/amostras.py). Cor nova = foto nova da amostra + próximo número. Nomes conferidos na loja em 09/12/2026.",
+  "tecidos": {
+    "linho": {
+      "nome": "Linho",
+      "acrescimoPorModulo": 0,
+      "maisPedido": true,
+      "descricao": "Trama aparente e toque natural. Combina com qualquer sala.",
+      "cores": [
+        {
+          "nome": "Caramelo",
+          "hex": "#986e46",
+          "cod": "LI-01"
+        },
+        {
+          "nome": "Cinza escuro",
+          "hex": "#5c6266",
+          "cod": "LI-02"
+        },
+        {
+          "nome": "Marinho",
+          "hex": "#3b4960",
+          "cod": "LI-03"
+        },
+        {
+          "nome": "Cinza",
+          "hex": "#bfb9b0",
+          "cod": "LI-04"
+        },
+        {
+          "nome": "Grafite",
+          "hex": "#7d7a74",
+          "cod": "LI-05"
+        },
+        {
+          "nome": "Cinza claro",
+          "hex": "#b3b3ad",
+          "cod": "LI-06"
+        },
+        {
+          "nome": "Marrom claro",
+          "hex": "#9d9082",
+          "cod": "LI-07"
+        },
+        {
+          "nome": "Off White",
+          "hex": "#ece6da",
+          "cod": "LI-08"
+        },
+        {
+          "nome": "Areia",
+          "hex": "#e0cfa8",
+          "cod": "LI-09"
+        }
+      ]
+    },
+    "boucle": {
+      "nome": "Bouclê",
+      "acrescimoPorModulo": 200,
+      "maisPedido": true,
+      "descricao": "Fio encaracolado, toque fofo e visual aconchegante.",
+      "cores": [
+        {
+          "nome": "Terracota",
+          "hex": "#d48049",
+          "cod": "BO-01"
+        },
+        {
+          "nome": "Gelo",
+          "hex": "#d2cecc",
+          "cod": "BO-02"
+        },
+        {
+          "nome": "Azul claro",
+          "hex": "#909a95",
+          "cod": "BO-03"
+        },
+        {
+          "nome": "Verde menta",
+          "hex": "#a5ae91",
+          "cod": "BO-04"
+        },
+        {
+          "nome": "Cinza",
+          "hex": "#adaaab",
+          "cod": "BO-05"
+        },
+        {
+          "nome": "Marrom claro",
+          "hex": "#a79482",
+          "cod": "BO-06"
+        },
+        {
+          "nome": "Mostarda",
+          "hex": "#d2a365",
+          "cod": "BO-07"
+        },
+        {
+          "nome": "Off White",
+          "hex": "#ece6da",
+          "cod": "BO-08"
+        },
+        {
+          "nome": "Marrom",
+          "hex": "#ad9782",
+          "cod": "BO-09"
+        }
+      ]
+    },
+    "suede": {
+      "nome": "Suede aveludado",
+      "acrescimoPorModulo": 0,
+      "maisPedido": false,
+      "descricao": "Toque macio e aveludado, com brilho suave.",
+      "cores": [
+        {
+          "nome": "Preto",
+          "hex": "#2a292a",
+          "cod": "SU-01"
+        },
+        {
+          "nome": "Verde oliva",
+          "hex": "#40493d",
+          "cod": "SU-02"
+        },
+        {
+          "nome": "Azul",
+          "hex": "#3c4f7a",
+          "cod": "SU-03"
+        },
+        {
+          "nome": "Cinza",
+          "hex": "#9b9a9e",
+          "cod": "SU-04"
+        },
+        {
+          "nome": "Terracota",
+          "hex": "#e07a3c",
+          "cod": "SU-05"
+        },
+        {
+          "nome": "Gelo",
+          "hex": "#e2e2e3",
+          "cod": "SU-06"
+        },
+        {
+          "nome": "Off White",
+          "hex": "#ece6d9",
+          "cod": "SU-07"
+        },
+        {
+          "nome": "Areia",
+          "hex": "#e4d6c3",
+          "cod": "SU-08"
+        },
+        {
+          "nome": "Café",
+          "hex": "#614e3f",
+          "cod": "SU-09"
+        }
+      ]
+    },
+    "linhao": {
+      "nome": "Linhão",
+      "acrescimoPorModulo": 200,
+      "maisPedido": false,
+      "descricao": "Trama grossa e marcada, com cara de tecido natural.",
+      "cores": [
+        {
+          "nome": "Verde musgo",
+          "hex": "#424b3a",
+          "cod": "LH-01"
+        },
+        {
+          "nome": "Caramelo",
+          "hex": "#b47033",
+          "cod": "LH-02"
+        },
+        {
+          "nome": "Grafite",
+          "hex": "#5d5a58",
+          "cod": "LH-03"
+        },
+        {
+          "nome": "Azul escuro",
+          "hex": "#555b74",
+          "cod": "LH-04"
+        },
+        {
+          "nome": "Cinza claro",
+          "hex": "#c7c4c2",
+          "cod": "LH-05"
+        },
+        {
+          "nome": "Off White",
+          "hex": "#ece6d9",
+          "cod": "LH-06"
+        }
+      ]
+    }
+  },
+  "ordemTecidos": {
+    "configurador": [
+      "linho",
+      "suede",
+      "boucle",
+      "linhao"
+    ],
+    "vitrine": [
+      "linho",
+      "boucle",
+      "suede",
+      "linhao"
+    ]
+  },
+  "babados": [
+    {
+      "id": "sem",
+      "nome": "Sem babado",
+      "cm": 0
+    },
+    {
+      "id": "vivo",
+      "nome": "Vivo 0,5 cm",
+      "cm": 0
+    },
+    {
+      "id": "b1",
+      "nome": "Babado 1 cm",
+      "cm": 1
+    },
+    {
+      "id": "b3",
+      "nome": "Babado 3 cm",
+      "cm": 3
+    },
+    {
+      "id": "b5",
+      "nome": "Babado 5 cm",
+      "cm": 5
+    }
+  ],
+  "_modelos": "Modelos do fornecedor 1 (dono, 08/12/2026): mesmo preço e mesma tabela do Ágata, todos retráteis. O anúncio de cada um começa com o acabamento dele, que o cliente ainda pode mudar. bracoArredondado: o braço só sai arredondado nessa largura; nas outras medidas ele fica quadrado. capa: tecido e cor da foto de capa do anúncio, que já vêm escolhidos quando ele abre (dono, 09/12/2026). O capitonê é no assento.",
+  "modelos": [
+    {
+      "id": "agata",
+      "nome": "Ágata",
+      "desc": "Braço quadrado, assento liso e babado de 5 cm, também no braço",
+      "capa": {"tecido": "linho", "cor": "Off White"},
+      "babado": "b5",
+      "capitone": false,
+      "cintas": false
+    },
+    {
+      "id": "monique",
+      "nome": "Monique",
+      "desc": "Braço arredondado, capitonê no assento, cintas de couro e babado de 5 cm",
+      "capa": {"tecido": "boucle", "cor": "Terracota"},
+      "babado": "b5",
+      "capitone": true,
+      "cintas": true,
+      "bracoArredondado": 10
+    },
+    {
+      "id": "monaco",
+      "nome": "Mônaco",
+      "desc": "Capitonê no assento, tira de couro com costura em X e babado de 3 cm",
+      "capa": {"tecido": "linho", "cor": "Cinza escuro"},
+      "babado": "b3",
+      "capitone": true,
+      "cintas": true
+    },
+    {
+      "id": "saturno",
+      "nome": "Saturno",
+      "desc": "Todo liso: sem babado, sem capitonê e sem cintas",
+      "capa": {"tecido": "boucle", "cor": "Gelo"},
+      "babado": "sem",
+      "capitone": false,
+      "cintas": false
+    },
+    {
+      "id": "genova",
+      "nome": "Genova",
+      "desc": "Vivo de 0,5 cm, capitonê no assento e cintas de couro",
+      "capa": {"tecido": "linho", "cor": "Marinho"},
+      "babado": "vivo",
+      "capitone": true,
+      "cintas": true
+    },
+    {
+      "id": "lagos",
+      "nome": "Lagos",
+      "desc": "Só o vivo de 0,5 cm, com assento liso",
+      "capa": {"tecido": "linho", "cor": "Areia"},
+      "babado": "vivo",
+      "capitone": false,
+      "cintas": false
+    }
+  ],
+  "rodape": {
+    "_como": "Opcional em qualquer modelo, cobrado por módulo (R$ 460 num sofá de 2 módulos).",
+    "nome": "Rodapé de madeira maciça",
+    "porModulo": 230
+  },
+  "_tabelasProprias": "Modelos com tabela própria (dono, 09/12/2026). faixas: [de cm, até cm, preço no Pix em linho ou suede]. assento: as opções de assento, com o valor por sofá (negativo = desconto); a primeira é a que vem no preço da tabela (valor 0). base: as opções de base, do mesmo jeito; sem \"base\", o modelo vem com pés. tecidoComoAgata: bouclê e linhão com o acréscimo por módulo do Ágata. rodapeComoAgata: aceita o rodapé de madeira no lugar dos pés, pelo valor por módulo do Ágata. Módulos: como no Ágata (dono, 10/12/2026) (até 2,80 m, 2 módulos; acima, 3). \"Molas ensacadas ou pillow top de 20 cm\" é uma opção só (dono, 10/12/2026): R$ 800 no Norte e no Catarina, R$ 1.200 no Rio; o Ice confort já vem com ela. capa: tecido e cor da foto de capa do anúncio (Ice confort: bouclê Off White, dono, 10/12/2026). Ice confort: o preço da tabela já é com molas ensacadas, pillow top de 20 cm e a base de madeira; o dono mandou '3,30 até 3,70' e '3,70 até 4,00', e 3,70 m fica na faixa de cima (confirmado em 10/12/2026). Módulos e rodapé do Norte e do Catarina confirmados em 10/12/2026.",
+  "tabelasProprias": [
+    {
+      "id": "norte",
+      "nome": "Norte",
+      "desc": "Retrátil, como o Ágata. Opcional: molas ensacadas e pillow top de 20 cm",
+      "capa": {"tecido": "boucle", "cor": "Off White"},
+      "faixas": [
+        [150, 200, 3240],
+        [210, 220, 3570],
+        [230, 240, 3720],
+        [250, 270, 3899],
+        [280, 300, 4240],
+        [310, 320, 4460],
+        [330, 350, 5320],
+        [360, 400, 5640]
+      ],
+      "assento": [
+        {"nome": "Assento padrão", "valor": 0},
+        {"nome": "Molas ensacadas e pillow top de 20 cm", "valor": 800}
+      ],
+      "tecidoComoAgata": true,
+      "rodapeComoAgata": true
+    },
+    {
+      "id": "ice",
+      "nome": "Ice confort",
+      "desc": "Retrátil, com 1,20 m de fundo fechado e 1,55 m aberto. Já vem com molas ensacadas, pillow top de 20 cm e base de madeira",
+      "capa": {"tecido": "boucle", "cor": "Off White"},
+      "faixas": [
+        [150, 200, 4195],
+        [210, 220, 4499],
+        [230, 240, 4629],
+        [250, 270, 4919],
+        [280, 300, 5410],
+        [310, 320, 6010],
+        [330, 360, 6280],
+        [370, 400, 6599]
+      ],
+      "assento": [
+        {"nome": "Molas ensacadas e pillow top de 20 cm", "valor": 0},
+        {"nome": "Molas bonel e pillow top de 14 cm", "valor": -600}
+      ],
+      "base": [
+        {"nome": "Base de madeira", "valor": 0}
+      ],
+      "tecidoComoAgata": true,
+      "rodapeComoAgata": false
+    },
+    {
+      "id": "catarina",
+      "nome": "Catarina",
+      "desc": "Retrátil. Opcional: molas ensacadas e pillow top de 20 cm",
+      "capa": {"tecido": "linho", "cor": "Off White"},
+      "faixas": [
+        [150, 200, 3240],
+        [210, 220, 3570],
+        [230, 240, 3720],
+        [250, 270, 3899],
+        [280, 300, 4240],
+        [310, 320, 4460],
+        [330, 350, 5320],
+        [360, 400, 5640]
+      ],
+      "assento": [
+        {"nome": "Assento padrão", "valor": 0},
+        {"nome": "Molas ensacadas e pillow top de 20 cm", "valor": 800}
+      ],
+      "tecidoComoAgata": true,
+      "rodapeComoAgata": true
+    },
+    {
+      "id": "rio",
+      "nome": "Rio",
+      "desc": "Fixo, não é retrátil, com moldura e base de madeira tauari",
+      "capa": {"tecido": "boucle", "cor": "Verde menta"},
+      "faixas": [
+        [200, 200, 3180],
+        [210, 210, 3280],
+        [220, 220, 3380],
+        [230, 230, 3580],
+        [240, 240, 3740],
+        [250, 250, 3780],
+        [260, 260, 3890],
+        [270, 270, 4090],
+        [280, 280, 4190],
+        [290, 290, 4390],
+        [300, 300, 4540],
+        [310, 310, 4690],
+        [320, 320, 4850],
+        [330, 330, 4950],
+        [340, 340, 5150],
+        [350, 350, 5250]
+      ],
+      "assento": [
+        {"nome": "Assento padrão", "valor": 0},
+        {"nome": "Molas ensacadas e pillow top de 20 cm", "valor": 1200}
+      ],
+      "base": [
+        {"nome": "Base de madeira tauari", "valor": 0},
+        {"nome": "Sem a base de madeira", "valor": -600}
+      ],
+      "tecidoComoAgata": true,
+      "rodapeComoAgata": false
+    }
+  ],
+  "_padrao": "Como cada anúncio começa: 2,00 m em todos os modelos (dono, 09/12/2026), braço de 10 cm e as molas de série. O tecido e a cor são os da foto de capa do modelo (capa) e o acabamento é o do modelo.",
+  "padrao": {
+    "cm": 200,
+    "braco": 10,
+    "molas": "bonel"
+  }
+}
