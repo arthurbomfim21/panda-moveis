@@ -389,7 +389,7 @@
     {
       "id": "norte",
       "nome": "Norte",
-      "desc": "Retrátil, como o Ágata. Opcional: molas ensacadas e pillow top de 20 cm",
+      "desc": "Retrátil e reclinável Zero Caixa. Opcional: molas ensacadas e pillow top de 20 cm",
       "capa": {"tecido": "boucle", "cor": "Off White"},
       "faixas": [
         [150, 200, 3240],
@@ -410,7 +410,7 @@
     },
     {
       "id": "ice",
-      "nome": "Ice confort",
+      "nome": "Ice Confort",
       "desc": "Retrátil, com 1,20 m de fundo fechado e 1,55 m aberto. Já vem com molas ensacadas, pillow top de 20 cm e base de madeira",
       "capa": {"tecido": "boucle", "cor": "Off White"},
       "faixas": [
