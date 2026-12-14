@@ -5,9 +5,9 @@
     "whatsappTexto": "(22) 99617-5259"
   },
   "pagamento": {
-    "_fatorCartao": "Preço no cartão = Pix × fatorCartao, arredondado ao real. Em 08/12/2026 o dono mandou manter cerca de 12% e conferir todo mês a taxa da maquininha em 10x.",
-    "parcelas": 10,
-    "fatorCartao": 1.125
+    "_fatorCartao": "Cartão (dono, 14/12/2026): Pix × fatorCartao (14%), dividido nas parcelas, com a parcela arredondada para cima até terminar em 0; total = parcela × parcelas.",
+    "parcelas": 12,
+    "fatorCartao": 1.14
   },
   "condicoes": {
     "prazoDiasUteis": 20,
