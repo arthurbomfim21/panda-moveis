@@ -1103,7 +1103,7 @@ html:has(.escolha[open]){overflow:hidden}
    <fieldset class="step"><legend>Escolha seu conforto</legend><div id="oS"></div></fieldset>
    <fieldset class="step"><legend>Acabamento da base</legend><div id="oR"></div></fieldset>
    <details class="mais" id="mais"><summary><span>Braço e acabamento<small>Opcional. Não muda o preço.</small></span></summary><div class="mais-in">
-   <fieldset class="step" id="stA"><legend>Largura do braço <small>não muda o preço</small></legend><div class="opts" id="oA"></div><div class="hint" id="aOnly" hidden></div><p class="hint">Os módulos são feitos de 10 em 10 cm, todos do mesmo tamanho, e o braço completa a medida. Por isso nem todo braço fecha toda medida: os tracejados mostram em que medida ficam disponíveis.</p></fieldset>
+   <fieldset class="step" id="stA"><legend>Largura do braço <small>não muda o preço</small></legend><div class="opts" id="oA"></div><div class="hint" id="aOnly" hidden></div></fieldset>
    <fieldset class="step" id="stB"><legend>Acabamento <small>não muda o preço</small></legend>
     <div class="sub3"><div><h3>Babado das almofadas</h3><div class="chips" id="oB"></div></div><div><h3>Capitonê no assento</h3><div class="chips" id="oP"></div></div><div><h3>Cintas laterais nos braços</h3><div class="chips" id="oI"></div></div></div>
    </fieldset>
@@ -1383,9 +1383,9 @@ function render(){
  if(k1){const ms=modsFor(c.cm),as=armsOf(c);$('#stM').hidden=ms.length<2;
   $('#oM').innerHTML=ms.length>1?`<div class="opts">${ms.map(m=>opt('m',m,m===c.m,m+' módulos',nb(brl(price({...c,m,arm:armsFor(c.cm,m).includes(c.arm)?c.arm:armsFor(c.cm,m)[0]}).pix))+' no Pix')).join('')}</div><p class="hint">Em ${mt(LIM)} dá para fazer 2 módulos maiores (com braço de ${armsFor(LIM,2).join(' ou ')} cm) ou 3 módulos.</p>`
    :`<p class="fixed"><b>${c.m} módulos</b> · ${c.m===2?`medidas até ${mt(LIM)} usam 2 módulos`:`acima de ${mt(LIM)} o sofá tem 3 módulos`}</p>`;
-  $('#oA').innerHTML=(o.rd?as:BR).map(a=>{if(as.includes(a))return opt('arm',a,a===c.arm,a+' cm',ARMN[a]);const p=perto(c,a);return p.length?`<button type="button" class="opt opt-x" data-act="armx" data-v="${a}" aria-pressed="${a===armP}">${a} cm<small>${ARMN[a]} · em ${p.map(x=>mt(x.cm)).join(' ou ')}</small></button>`:''}).join('');
+  $('#oA').innerHTML=(o.rd?as:BR).map(a=>{if(as.includes(a))return opt('arm',a,a===c.arm,a+' cm');const p=perto(c,a);return p.length?`<button type="button" class="opt opt-x" data-act="armx" data-v="${a}" aria-pressed="${a===armP}">${a} cm<small>em ${p.map(x=>mt(x.cm)).join(' ou ')}</small></button>`:''}).join('');
   const ao=$('#aOnly'),px=!o.rd&&armP&&!as.includes(armP)?perto(c,armP):[];
-  if(px.length){ao.hidden=false;ao.innerHTML=`<p>O braço de ${armP} cm não fecha ${mt(c.cm)}. Para usar esse braço, escolha a nova medida:</p><div class="opts">${px.map(x=>opt('armcm',x.cm+'.'+x.m,false,mt(x.cm)+(x.m!==c.m?` · ${x.m} módulos`:''),nb(brl(price({...c,cm:x.cm,m:x.m,arm:armP}).pix))+' no Pix')).join('')}</div>`}
+  if(px.length){ao.hidden=false;ao.innerHTML=`<p>Braço de ${armP} cm: escolha a medida</p><div class="opts">${px.map(x=>opt('armcm',x.cm+'.'+x.m,false,mt(x.cm)+(x.m!==c.m?` · ${x.m} módulos`:''),nb(brl(price({...c,cm:x.cm,m:x.m,arm:armP}).pix))+' no Pix')).join('')}</div>`}
   else{armP=null;const av=o.rd?(redondo(c)?`O ${o.n} tem braço arredondado, só de ${o.rd} cm.`:`Em ${mt(c.cm)}${ms.length>1?` com ${c.m} módulos`:''}, o braço de ${o.rd} cm não fecha a medida: o ${o.n} sai com braço quadrado.`):'';
    ao.hidden=!av;ao.textContent=av}
   $('#oB').innerHTML=BAB.map(([k,n])=>opt('bab',k,k===c.bab,n)).join('');
