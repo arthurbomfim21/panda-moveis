@@ -48,11 +48,12 @@
     }
   },
   "modulos": {
-    "_como": "Cada módulo mede no máximo isso. Um braço só é oferecido se medida − 2 × braço ≤ módulos × larguraMaximaCm.",
+    "_como": "Módulos feitos de 10 em 10 cm, de larguraMinimaCm a larguraMaximaCm, todos do mesmo tamanho no sofá (dono, 14/12/2026). Um braço só fecha a medida se (medida − 2 × braço) dividido pelo número de módulos der uma medida de módulo válida.",
+    "larguraMinimaCm": 60,
     "larguraMaximaCm": 120
   },
   "bracos": {
-    "_como": "Larguras de braço oferecidas (cm). Medida ímpar em decímetros (ex.: 1,90 m) usa \"impar\"; par (ex.: 2,00 m) usa \"par\". Não mudam o preço.",
+    "_como": "Larguras de braço (cm): o site mostra todas (impar + par). As que não fecham a medida aparecem com a medida mais próxima em que ficam disponíveis, e a medida só muda quando o cliente escolhe (dono, 14/12/2026). Não mudam o preço.",
     "impar": [
       5,
       15
