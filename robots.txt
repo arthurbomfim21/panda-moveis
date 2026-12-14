@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.pandamoveis.com.br/sitemap.xml
+Sitemap: https://pandamoveis.com.br/sitemap.xml
