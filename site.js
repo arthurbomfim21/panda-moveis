@@ -344,7 +344,7 @@ if($('#cena')){
  // Com "reduzir movimento" ou economia de dados, ou se o aparelho não deixa tocar sozinho, fica a foto e o botão de tocar. Fora da tela, para.
  (()=>{const cena=$('#cena'),b=$('[data-act=cenav]');let v=null,quer=false,visto=true;
   const marca=()=>{const on=!!v&&!v.paused;b.classList.toggle('parado',!on);b.setAttribute('aria-label',on?'Pausar o vídeo':'Tocar o vídeo')};
-  const toca=()=>{if(!v){v=document.createElement('video');Object.assign(v,{muted:true,loop:true,playsInline:true,src:'img/entrada-agata.mp4',width:888,height:1920});
+  const toca=()=>{if(!v){v=document.createElement('video');Object.assign(v,{muted:true,loop:true,playsInline:true,src:matchMedia('(min-width:901px)').matches?'img/entrada-agata.mp4':'img/entrada-agata-cel.mp4',width:1080,height:2336});
     // no final verde, com o panda e o nome da loja (de 9,1 a 12,1 s: tools/entrada.py), some o que é do sofá: a etiqueta e o escurecido
     v.addEventListener('timeupdate',()=>cena.parentNode.classList.toggle('fim',v.currentTime>9&&v.currentTime<11.9));
     v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.tabIndex=-1;
